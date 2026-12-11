@@ -1,0 +1,4 @@
+MantOS DupPurge - How to Use
+
+1. Choose Source Folder.
+2. Click Remove Duplicates (permanently deletes duplicate copies).
